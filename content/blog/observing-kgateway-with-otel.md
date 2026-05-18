@@ -6,7 +6,7 @@ author: Kasper Borg Nissen
 excludeSearch: true
 ---
 
-*This post was originally published on the [OpenTelemetry blog](https://opentelemetry.io/blog/2026/observing-kgateway-with-otel/).*
+*This post was originally published on the [Dash0 blog](https://www.dash0.com/blog/understanding-opentelemetry-support-in-kgateway).*
 
 [kgateway](https://kgateway.dev/) is a Kubernetes Gateway API implementation
 based on [Envoy](https://www.envoyproxy.io/). Like other gateways and ingress
